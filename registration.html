@@ -1,0 +1,156 @@
+<!doctype html>
+<!--
+  Band9 IELTS & PTE Institute — Website #21 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Register — Band9 IELTS &amp; PTE Institute | #21</title>
+<meta name="description" content="Register for an IELTS or PTE course at Band9 Institute, Lahore — pick your test, course, batch and trainer, see the fee live, get a registration reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="info-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>New batches start every Monday</b> — free demo class this Saturday, walk-ins welcome.</span>
+    <span>Call: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Band9 IELTS and PTE Institute home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3ZM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82Z"/></svg>
+      </span>
+      <span><b>Band9</b><small>IELTS &amp; PTE INSTITUTE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="courses.html" data-page="courses">Courses</a>
+      <a href="mock-tests.html" data-page="mock-tests">Mock Tests</a>
+      <a href="registration.html" data-page="registration" class="active">Registration</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #21</span>
+    <a class="btn btn-primary" href="registration.html">Register Now</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Registration</span><h1>Register in under a minute</h1><p class="lead">Pick your test, course and batch — you will see the fee instantly, get a registration reference, and we confirm every registration with a call or SMS.</p></div></div>
+<!-- REGISTRATION -->
+<section class="block alt" id="register">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">Registration</span>
+      <h2>Register in under a minute</h2>
+      <p>Pick your test, course and batch — you'll see the fee instantly. We confirm every registration with a call or SMS.</p>
+    </div>
+    <div class="steps" aria-label="How registration works">
+      <div class="step"><b>1</b><span><strong>Pick test &amp; course</strong><small>IELTS or PTE — with a clear fee in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Choose batch &amp; start date</strong><small>See the fee update live as you pick.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Confirm &amp; get your reference</strong><small>We call or SMS to confirm — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="regForm" novalidate>
+        <h3>Registration details</h3>
+        <p class="sub">Fields marked * are required. For a free demo class, just call <a href="tel:+923007654321"><b>0300 765 4321</b></a> instead of registering.</p>
+        <div class="f-grid">
+          <div class="full">
+            <label class="fl">Test *</label>
+            <div class="pet-pick" id="testPick">
+              <button type="button" class="active" data-test="IELTS">📖 IELTS</button>
+              <button type="button" data-test="PTE">💻 PTE</button>
+              <button type="button" data-test="Mock Test">📝 Mock Test Only</button>
+            </div>
+          </div>
+          <div><label class="fl" for="fullName">Your full name *</label><input id="fullName" required placeholder="e.g. Ali Hassan" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="course">Course *</label>
+            <select id="course">
+              <option value="25000" data-label="IELTS Academic (6 weeks)" data-test="IELTS">IELTS Academic — 6 weeks — Rs. 25,000</option>
+              <option value="22000" data-label="IELTS General Training (6 weeks)" data-test="IELTS">IELTS General Training — 6 weeks — Rs. 22,000</option>
+              <option value="28000" data-label="PTE Academic (5 weeks)" data-test="PTE">PTE Academic — 5 weeks — Rs. 28,000</option>
+              <option value="15000" data-label="IELTS Crash Course (2 weeks)" data-test="IELTS">IELTS Crash Course — 2 weeks — Rs. 15,000</option>
+              <option value="12000" data-label="Speaking & Writing Booster (3 weeks)" data-test="IELTS PTE">Speaking &amp; Writing Booster — 3 weeks — Rs. 12,000</option>
+              <option value="2500" data-label="One-to-One Coaching (per hour)" data-test="IELTS PTE">One-to-One Coaching — Rs. 2,500 / hour</option>
+              <option value="3000" data-label="IELTS Full Mock Test" data-test="Mock Test">IELTS Full Mock Test — Rs. 3,000</option>
+              <option value="3500" data-label="PTE Full Mock Test" data-test="Mock Test">PTE Full Mock Test — Rs. 3,500</option>
+              <option value="1500" data-label="Speaking-Only Mock Test" data-test="Mock Test">Speaking-Only Mock Test — Rs. 1,500</option>
+            </select>
+          </div>
+          <div><label class="fl" for="batch">Preferred batch</label>
+            <select id="batch">
+              <option>Morning — 9:00–11:00 AM</option><option>Afternoon — 12:00–2:00 PM</option><option selected>Evening — 4:00–6:00 PM</option><option>Night — 6:00–8:00 PM</option><option>Weekend — Sat–Sun 10:00 AM–1:00 PM</option>
+            </select>
+          </div>
+          <div><label class="fl" for="trainer">Preferred trainer</label>
+            <select id="trainer">
+              <option>First available</option><option>Mr. Usman Tariq</option><option>Ms. Ayesha Rahman</option><option>Mr. Bilal Hussain</option>
+            </select>
+          </div>
+          <div><label class="fl" for="date">Preferred start date *</label><input type="date" id="date" required /></div>
+          <div><label class="fl" for="target">Target score (optional)</label><input id="target" placeholder="e.g. Band 7.5 / PTE 79" /></div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (test date, weak modules, visa deadline)</label><textarea id="notes" rows="3" placeholder="e.g. My IELTS test is on 15 December, I need Band 7 in Writing…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Registration →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send registration on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Registration summary">
+        <h3>Your registration summary</h3>
+        <div class="sum-row"><span>Test</span><b id="sumTest">IELTS</b></div>
+        <div class="sum-row"><span>Course</span><b id="sumCourse">IELTS Academic (6 weeks)</b></div>
+        <div class="sum-row"><span>Batch</span><b id="sumBatch">Evening — 4:00–6:00 PM</b></div>
+        <div class="sum-row"><span>Trainer</span><b id="sumTrainer">First available</b></div>
+        <div class="sum-row"><span>Start date</span><b id="sumDate">Select a date</b></div>
+        <div class="sum-total"><span>Course fee</span><span id="sumTotal">Rs. 25,000</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Fee includes study material, practice books and weekly mock tests. Your first mock test is <b>free</b> with any course. Pay at the institute or by bank transfer — details shared on confirmation.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help registering?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp the institute and we'll register you.</p>
+        <a class="btn btn-ghost" href="tel:+923007654321" style="width:100%;justify-content:center">☎ 0300 765 4321</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Band9 IELTS &amp; PTE Institute</h4>
+        <p>IELTS &amp; PTE preparation, weekly mock tests and expert trainers in Lahore. Your target band starts here.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Courses</h4>
+        <a href="courses.html">IELTS Academic</a><a href="courses.html">IELTS General Training</a><a href="courses.html">PTE Academic</a><a href="courses.html">IELTS Crash Course</a><a href="courses.html">Speaking &amp; Writing Booster</a>
+      </div>
+      <div><h4>Institute</h4>
+        <a href="about.html">Meet Our Trainers</a><a href="mock-tests.html">Mock Tests</a><a href="registration.html">Register</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321</a><a href="mailto:hello@band9institute.pk">hello@band9institute.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Band9 IELTS &amp; PTE Institute. All rights reserved.</span>
+      <span>Website #21 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
